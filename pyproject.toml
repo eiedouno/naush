@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naush"
+version = "0.1.0"
+description = "A bash dashboard with validation-based syntax highlighting and an interactive completion menu, prompt fixed to the bottom of the screen."
+requires-python = ">=3.10"
+dependencies = [
+    "prompt_toolkit>=3.0.43",
+    "pygments>=2.17.0",
+]
+
+[project.scripts]
+naush = "naush.__main__:main"
+
+[tool.setuptools]
+packages = ["naush", "naush.widgets"]
